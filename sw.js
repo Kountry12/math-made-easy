@@ -1,8 +1,9 @@
-const CACHE = "mme-v1";
+const CACHE = "mme-v2";
 const ASSETS = [
   "./",
   "./index.html",
   "./data-index.js",
+  "./data-book.js",
   "./data-pa.js",
   "./data-a1.js",
   "./data-geo.js",
